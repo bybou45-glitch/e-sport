@@ -1,34 +1,30 @@
-/* === Code commun du tournoi : à coller dans css/style.css === */
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap");
 
 :root {
-  /* Couleurs */
-  --couleur-fond: #0E1020;
-  --couleur-carte: #171A2E;
-  --couleur-bordure: #262A45;
-  --couleur-texte: #F2F3F8;
-  --couleur-texte-doux: #A7ABC4;
-  --couleur-principale: #6D5BFF;
-  --couleur-accent: #2EE6D6;
-
-  /* Polices */
+  --couleur-fond: #0e1020;
+  --couleur-carte: #171a2e;
+  --couleur-bordure: #262a45;
+  --couleur-texte: #f2f3f8;
+  --couleur-texte-doux: #a7abc4;
+  --couleur-principale: #6d5bff;
+  --couleur-accent: #2ee6d6;
   --police-titres: "Space Grotesk", sans-serif;
   --police-texte: "Inter", sans-serif;
-
-  /* Formes */
   --arrondi: 12px;
-  --espace: 24px;
 }
 
 body {
-  margin: 0;
   background: var(--couleur-fond);
   color: var(--couleur-texte);
   font-family: var(--police-texte);
   line-height: 1.6;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3,
+h4,
+summary {
   font-family: var(--police-titres);
 }
 
@@ -36,27 +32,100 @@ a {
   color: var(--couleur-accent);
 }
 
-.bouton {
-  display: inline-block;
-  background: var(--couleur-principale);
-  color: #FFFFFF;
-  padding: 12px 24px;
-  border-radius: var(--arrondi);
-  text-decoration: none;
-  font-weight: 600;
+.text-muted-custom {
+  color: var(--couleur-texte-doux) !important;
 }
 
-.carte {
+.box {
   background: var(--couleur-carte);
   border: 1px solid var(--couleur-bordure);
   border-radius: var(--arrondi);
-  padding: var(--espace);
 }
 
-/* === Page Accueil (joueur 1) === */
+.btn-violet {
+  background: var(--couleur-principale);
+  border: 1px solid var(--couleur-principale);
+  color: #fff;
+  font-weight: 600;
+}
 
+.btn-violet:hover,
+.btn-violet:focus-visible {
+  background: #5d4be8;
+  border-color: #5d4be8;
+  color: #fff;
+}
 
-/* === Page Jeux (joueur 2) === */
+.champ {
+  background-color: #101224;
+  border-color: var(--couleur-bordure);
+  color: var(--couleur-texte);
+}
 
+.champ::placeholder {
+  color: #777d9d;
+}
 
-/* === Page Inscription (joueur 3) === */
+.champ:focus {
+  background-color: #101224;
+  border-color: var(--couleur-accent);
+  color: var(--couleur-texte);
+  box-shadow: 0 0 0 0.2rem rgba(46, 230, 214, 0.18);
+}
+
+.tarifs-table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--couleur-texte);
+}
+
+.tarifs-table .prix {
+  color: var(--couleur-accent);
+  font-weight: 600;
+}
+
+.bonus-box {
+  background: rgba(14, 16, 32, 0.55);
+  border: 1px dashed var(--couleur-bordure);
+  border-radius: 8px;
+}
+
+.confirm-banner {
+  color: var(--couleur-accent);
+}
+
+.map-box {
+  overflow: hidden;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 8px;
+}
+
+.map-box iframe {
+  display: block;
+  width: 100%;
+  height: 180px;
+  border: 0;
+}
+
+.faq-item {
+  padding: 14px 16px;
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 10px;
+}
+
+.faq-item summary {
+  color: var(--couleur-texte);
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.faq-item summary::marker {
+  color: var(--couleur-accent);
+}
+
+.faq-item p {
+  margin: 12px 0 0;
+  color: var(--couleur-texte-doux);
+  font-size: 0.875rem;
+}
