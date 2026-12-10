@@ -1,0 +1,62 @@
+/* === Code commun du tournoi : à coller dans css/style.css === */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap");
+
+:root {
+  /* Couleurs */
+  --couleur-fond: #0E1020;
+  --couleur-carte: #171A2E;
+  --couleur-bordure: #262A45;
+  --couleur-texte: #F2F3F8;
+  --couleur-texte-doux: #A7ABC4;
+  --couleur-principale: #6D5BFF;
+  --couleur-accent: #2EE6D6;
+
+  /* Polices */
+  --police-titres: "Space Grotesk", sans-serif;
+  --police-texte: "Inter", sans-serif;
+
+  /* Formes */
+  --arrondi: 12px;
+  --espace: 24px;
+}
+
+body {
+  margin: 0;
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--police-titres);
+}
+
+a {
+  color: var(--couleur-accent);
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--couleur-principale);
+  color: #FFFFFF;
+  padding: 12px 24px;
+  border-radius: var(--arrondi);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.carte {
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--arrondi);
+  padding: var(--espace);
+}
+
+/* === Page Accueil (joueur 1) === */
+
+
+/* === Page Jeux (joueur 2) === */
+
+
+/* === Page Inscription (joueur 3) === */
