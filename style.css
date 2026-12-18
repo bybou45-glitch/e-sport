@@ -76,6 +76,32 @@ a {
   object-fit: cover;   /* l'image est recadrée, pas déformée */
   border-radius: 8px;  /* coins arrondis */
 }
+/* Espace entre les parties de la page */
+section {
+  margin-bottom: 48px;
+}
 
+/* Le tableau du planning */
+.tableau-scroll {
+  overflow-x: auto;    /* défilement horizontal sur téléphone */
+}
+
+.planning {
+  width: 100%;
+  border-collapse: collapse;   /* colle les bordures entre elles */
+  background: var(--couleur-carte);
+}
+
+.planning th,
+.planning td {
+  padding: 12px;
+  border: 1px solid var(--couleur-bordure);
+  text-align: left;
+}
+
+.planning th {
+  background: var(--couleur-principale);   /* violet du thème */
+  color: white;
+}
 
 /* === Page Inscription (joueur 3) === */
