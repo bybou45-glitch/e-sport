@@ -57,6 +57,25 @@ a {
 
 
 /* === Page Jeux (joueur 2) === */
+/* Les 4 cartes côte à côte */
+.liste-jeux {
+  display: flex;       /* met les cartes en ligne */
+  flex-wrap: wrap;     /* passe à la ligne s'il n'y a plus de place */
+  gap: 20px;           /* espace entre les cartes */
+}
+
+.liste-jeux .carte {
+  flex: 1;             /* toutes les cartes ont la même largeur */
+  min-width: 220px;    /* sur téléphone, elles passent les unes sous les autres */
+}
+
+/* Les images des cartes */
+.liste-jeux img {
+  width: 100%;         /* l'image prend toute la largeur de la carte */
+  height: 160px;       /* même hauteur pour toutes */
+  object-fit: cover;   /* l'image est recadrée, pas déformée */
+  border-radius: 8px;  /* coins arrondis */
+}
 
 
 /* === Page Inscription (joueur 3) === */
