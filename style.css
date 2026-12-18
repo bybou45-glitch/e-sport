@@ -57,38 +57,50 @@ a {
 
 
 /* === Page Jeux (joueur 2) === */
-/* Les 4 cartes côte à côte */
-.liste-jeux {
-  display: flex;       /* met les cartes en ligne */
-  flex-wrap: wrap;     /* passe à la ligne s'il n'y a plus de place */
-  gap: 20px;           /* espace entre les cartes */
+
+/* navigation */
+.navbar {
+  background: var(--couleur-carte);
+  border-bottom: 1px solid var(--couleur-bordure);
+  margin-bottom: 32px;
 }
 
-.liste-jeux .carte {
-  flex: 1;             /* toutes les cartes ont la même largeur */
-  min-width: 220px;    /* sur téléphone, elles passent les unes sous les autres */
+.navbar-brand {
+  font-family: var(--police-titres);
+  font-weight: bold;
 }
 
-/* Les images des cartes */
-.liste-jeux img {
-  width: 100%;         /* l'image prend toute la largeur de la carte */
-  height: 160px;       /* même hauteur pour toutes */
-  object-fit: cover;   /* l'image est recadrée, pas déformée */
-  border-radius: 8px;  /* coins arrondis */
-}
-/* Espace entre les parties de la page */
 section {
   margin-bottom: 48px;
 }
 
-/* Le tableau du planning */
+/* cartes des jeux */
+.liste-jeux {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.liste-jeux .carte {
+  flex: 1;
+  min-width: 220px;
+}
+
+.liste-jeux img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* planning */
 .tableau-scroll {
-  overflow-x: auto;    /* défilement horizontal sur téléphone */
+  overflow-x: auto;
 }
 
 .planning {
   width: 100%;
-  border-collapse: collapse;   /* colle les bordures entre elles */
+  border-collapse: collapse;
   background: var(--couleur-carte);
 }
 
@@ -96,14 +108,14 @@ section {
 .planning td {
   padding: 12px;
   border: 1px solid var(--couleur-bordure);
-  text-align: left;
 }
 
 .planning th {
-  background: var(--couleur-principale);   /* violet du thème */
+  background: var(--couleur-principale);
   color: white;
 }
-/* Les 3 lots côte à côte */
+
+/* lots */
 .liste-lots {
   display: flex;
   flex-wrap: wrap;
@@ -117,9 +129,10 @@ section {
 }
 
 .lot .place {
-  font-family: var(--police-titres);
   font-size: 24px;
   font-weight: bold;
-  color: var(--couleur-accent);   /* turquoise du thème */
+  color: var(--couleur-accent);
 }
+
+
 /* === Page Inscription (joueur 3) === */
