@@ -103,5 +103,23 @@ section {
   background: var(--couleur-principale);   /* violet du thème */
   color: white;
 }
+/* Les 3 lots côte à côte */
+.liste-lots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
 
+.lot {
+  flex: 1;
+  min-width: 200px;
+  text-align: center;
+}
+
+.lot .place {
+  font-family: var(--police-titres);
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--couleur-accent);   /* turquoise du thème */
+}
 /* === Page Inscription (joueur 3) === */
