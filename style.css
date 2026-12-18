@@ -58,5 +58,81 @@ a {
 
 /* === Page Jeux (joueur 2) === */
 
+/* navigation */
+.navbar {
+  background: var(--couleur-carte);
+  border-bottom: 1px solid var(--couleur-bordure);
+  margin-bottom: 32px;
+}
+
+.navbar-brand {
+  font-family: var(--police-titres);
+  font-weight: bold;
+}
+
+section {
+  margin-bottom: 48px;
+}
+
+/* cartes des jeux */
+.liste-jeux {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.liste-jeux .carte {
+  flex: 1;
+  min-width: 220px;
+}
+
+.liste-jeux img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* planning */
+.tableau-scroll {
+  overflow-x: auto;
+}
+
+.planning {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--couleur-carte);
+}
+
+.planning th,
+.planning td {
+  padding: 12px;
+  border: 1px solid var(--couleur-bordure);
+}
+
+.planning th {
+  background: var(--couleur-principale);
+  color: white;
+}
+
+/* lots */
+.liste-lots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.lot {
+  flex: 1;
+  min-width: 200px;
+  text-align: center;
+}
+
+.lot .place {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--couleur-accent);
+}
+
 
 /* === Page Inscription (joueur 3) === */
